@@ -48,12 +48,13 @@ const Footer = () => {
                     <Link to={"https://github.com/ThomasMumladze?tab=repositories"} target="_blank">
                         <FaLinkedin />
                     </Link>
+                    <p>V1.0.0</p>
                 </div>
             </div>
             <div className="developer">
                 <H3 title={`made by Thomas Mumladze 2026`} />
                 <p>
-                    @No Copyright{" "}
+                    @No Copyright
                     <Link to={"https://github.com/ThomasMumladze/dev-portfolio"} target="_blank">
                         portfolio Rep
                     </Link>

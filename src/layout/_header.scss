@@ -1,0 +1,81 @@
+$nav-height: 76px;
+$container-max: 1180px;
+$gradient-accent: linear-gradient(135deg, #7c9cbf 0%, #8b7fb8 100%);
+$border: #262b35;
+$surface: #171a21;
+
+.main-header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    height: $nav-height;
+    background: rgba(15, 17, 21, 0.78);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border-bottom: 1px solid rgba(38, 43, 53, 0.75);
+    display: flex;
+    align-items: center;
+
+    &--inner {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 24px;
+        width: 100%;
+        margin: 0 auto;
+        padding: 0 24px;
+        position: relative;
+        z-index: 1;
+        max-width: $container-max;
+
+        .brand {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            font-weight: 700;
+            font-size: 1rem;
+            letter-spacing: -0.02em;
+
+            span {
+                color: #fff;
+                text-transform: capitalize;
+            }
+
+            .brand-mark {
+                width: 36px;
+                height: 36px;
+                border-radius: 10px;
+                background: $gradient-accent;
+                display: grid;
+                place-items: center;
+                color: #0f1115;
+                font-weight: 800;
+                font-size: 0.88rem;
+                letter-spacing: -0.04em;
+                box-shadow: 0 8px 20px -8px rgba(124, 156, 191, 0.6);
+            }
+        }
+
+        .nav-actions {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+
+            .btn-sm {
+                padding: 9px 18px;
+                font-size: 0.88rem;
+                border-radius: 10px;
+                background: $gradient-accent;
+                color: #0f1115;
+                font-weight: 600;
+                box-shadow: 0 10px 26px -10px rgba(124, 156, 191, 0.55);
+                transition: 0.15s ease-in-out;
+
+                &:hover {
+                    transform: translateY(-2px);
+                    box-shadow: 0 14px 32px -10px rgba(139, 127, 184, 0.65);
+                }
+            }
+        }
+    }
+}

@@ -3,7 +3,7 @@ import { useState } from "react";
 
 // ========== Constants ========== //
 import H3 from "../../../components/H3";
-import Button from "../../../components/Button";
+import Button from "../../../components/ui/button/Button";
 import Input from "../../../components/Input";
 
 // ========== Constants ========== //

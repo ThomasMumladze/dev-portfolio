@@ -2,7 +2,7 @@ import Navigation from "./Navigation";
 
 import { useEffect, useState } from "react";
 
-import Button from "./Button";
+import Button from "./ui/button/Button";
 
 import { LuRefreshCcw } from "react-icons/lu";
 

@@ -1,4 +1,3 @@
-@use "./style/layouts/header";
 @use "./style/layouts/footer";
 
 // ========== Pages ========== //
@@ -21,7 +20,6 @@
 @use "./style/components/card";
 @use "./style/components/skillCard";
 @use "./style/components/input";
-@use "./style/components/button";
 @use "./style/components/h1";
 @use "./style/components/h3";
 @use "./style/components/github_repo";

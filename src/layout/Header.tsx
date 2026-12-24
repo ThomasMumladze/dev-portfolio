@@ -1,3 +1,4 @@
+import "./_header.scss";
 // ========== component ========== //
 import { Link } from "react-router";
 
@@ -44,18 +45,26 @@ const Header = () => {
     }, []);
 
     return (
-        <header>
-            <div className="header-content">
-                <h1>thomas mumladze</h1>
-                <div>
-                    <Navigation />
+        <header className="main-header">
+            <div className="main-header--inner">
+                <a href="#top" className="brand" aria-label="Alex Mercer Home">
+                    <span className="brand-mark">TM</span>
+                    <span>Thomas mumladze</span>
+                </a>
+
+                <Navigation />
+
+                <div className="nav-actions">
+                    <Link to={"/Contact"} className="btn-sm">
+                        Contact
+                    </Link>
 
                     {isAuth ? (
-                        <Link className="login-page-link" to="/admin-dashboard">
+                        <Link className="btn-sm" to="/admin-dashboard">
                             admin
                         </Link>
                     ) : (
-                        <Link className="login-page-link" to={"/log-in"}>
+                        <Link className="btn-sm" to={"/log-in"}>
                             login
                         </Link>
                     )}

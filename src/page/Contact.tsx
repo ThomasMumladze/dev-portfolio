@@ -2,7 +2,7 @@
 import { useEffect, useState } from "react";
 
 // ========== Component ========== //
-import Button from "../components/Button";
+import Button from "../components/ui/button/Button";
 import H3 from "../components/H3";
 import Input from "../components/Input";
 import TextArea from "../components/Textarea";
