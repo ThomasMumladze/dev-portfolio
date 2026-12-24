@@ -1,0 +1,53 @@
+@use "../../../style/variable" as *;
+.hero-content {
+    .hero-badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 9px;
+        padding: 7px 14px;
+        border-radius: $radius-pill;
+        background: rgba(23, 26, 33, 0.9);
+        border: 1px solid $border;
+        font-size: 0.82rem;
+        color: $text-secondary;
+        margin-bottom: 24px;
+
+        .status-dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: #7c9cbf;
+            box-shadow: 0 0 0 4px rgba(124, 156, 191, 0.18);
+        }
+    }
+
+    .hero-title {
+        font-size: clamp(2.25rem, 5.2vw, 4rem);
+        font-weight: 700;
+        line-height: 1.08;
+        letter-spacing: -0.032em;
+        margin-bottom: 22px;
+        color: $text-main;
+
+        .gradient-text {
+            background: $gradient-accent;
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+    }
+
+    .hero-subtitle {
+        font-size: 1.08rem;
+        color: $text-secondary;
+        max-width: 540px;
+        line-height: 1.72;
+        margin-bottom: 34px;
+    }
+
+    .hero-cta {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 14px;
+    }
+}

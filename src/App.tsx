@@ -12,6 +12,7 @@ import ContextMenu from "./components/ContextMenu";
 // ========== Authorization ========== //
 import useAuthorization from "./hook/useAuthorization";
 import type { Authorization } from "./types/authorization";
+import Home from "./feature/home/Home";
 
 function App() {
     const { ...authorization } = useAuthorization() as Authorization;
@@ -23,9 +24,11 @@ function App() {
 
     return (
         <>
-            <ContextMenu />
+            {/* <ContextMenu /> */}
             <main>
-                <Outlet context={{ authorization }} />
+                {/* <Outlet context={{ authorization }} /> */}
+
+                <Home />
             </main>
         </>
     );

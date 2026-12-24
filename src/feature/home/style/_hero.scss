@@ -1,0 +1,53 @@
+@use "./hero-card";
+@use "./hero-content";
+
+@use "../../../style/variable" as *;
+
+.hero {
+    min-height: calc(100vh - $nav-height);
+    background-color: #0f1115;
+    display: flex;
+    align-items: center;
+    padding: 64px 0 88px;
+
+    position: relative;
+    overflow: clip;
+    isolation: isolate;
+
+    &--grid-container {
+        display: grid;
+        grid-template-columns: 1.12fr 0.88fr;
+        max-width: $container-max;
+        align-items: center;
+        gap: 56px;
+        width: 100%;
+        margin: 0 auto;
+        padding: 0 24px;
+        position: relative;
+    }
+
+    .ambient-glow {
+        position: absolute;
+        border-radius: 50%;
+        filter: blur(110px);
+        pointer-events: none;
+        z-index: 0;
+        opacity: 0.32;
+    }
+
+    .glow-1 {
+        width: 520px;
+        height: 520px;
+        top: -120px;
+        left: -140px;
+        background: radial-gradient(circle, rgba(124, 156, 191, 0.55), transparent 70%);
+    }
+
+    .glow-2 {
+        width: 480px;
+        height: 480px;
+        top: 120px;
+        right: -120px;
+        background: radial-gradient(circle, rgba(139, 127, 184, 0.5), transparent 70%);
+    }
+}
