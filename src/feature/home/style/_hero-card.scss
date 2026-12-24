@@ -92,15 +92,23 @@
             text-align: center;
 
             .portrait-icon {
-                width: 132px;
-                height: 132px;
+                width: 172px;
+                height: 172px;
                 border-radius: 50%;
                 border: 1px solid rgba(124, 156, 191, 0.35);
                 background: linear-gradient(145deg, rgba(124, 156, 191, 0.12), rgba(139, 127, 184, 0.12));
-                display: grid;
-                place-items: center;
                 margin-bottom: 20px;
                 box-shadow: inset 0 0 32px rgba(124, 156, 191, 0.12);
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                overflow: hidden;
+
+                img {
+                    width: 100%;
+                    object-fit: cover;
+                    height: 100%;
+                }
             }
 
             .portrait-name {
