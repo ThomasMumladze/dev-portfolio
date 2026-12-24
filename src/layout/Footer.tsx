@@ -48,7 +48,7 @@ const Footer = () => {
                     <Link to={"https://github.com/ThomasMumladze?tab=repositories"} target="_blank">
                         <FaLinkedin />
                     </Link>
-                    <p>V1.0.0</p>
+                    <p>V1.0.1</p>
                 </div>
             </div>
             <div className="developer">

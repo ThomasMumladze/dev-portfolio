@@ -20,19 +20,35 @@
         align-items: center;
         gap: 12px;
         z-index: 2;
+    }
 
-        .icon {
-            width: 34px;
-            height: 34px;
-            border-radius: 10px;
-            background: $gradient-subtle;
-            border: 1px solid rgba(124, 156, 191, 0.25);
-            display: grid;
-            place-items: center;
-            color: $accent-blue;
-            flex-shrink: 0;
+    .icon {
+        width: 34px;
+        height: 34px;
+        border-radius: 10px;
+        background: $gradient-subtle;
+        border: 1px solid rgba(124, 156, 191, 0.25);
+        display: grid;
+        place-items: center;
+        color: $accent-blue;
+        flex-shrink: 0;
+    }
+
+    .card-content {
+        .card-label {
+            font-size: 0.72rem;
+            color: $text-muted;
+            line-height: 1.25;
+        }
+
+        .card-value {
+            font-size: 0.86rem;
+            font-weight: 600;
+            color: $text-main;
+            line-height: 1.3;
         }
     }
+
     &__info-card--top {
         top: 44px;
         left: -12px;

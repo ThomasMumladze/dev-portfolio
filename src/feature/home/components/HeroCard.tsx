@@ -1,16 +1,16 @@
-import { GiAlarmClock } from "react-icons/gi";
+import { LuCodeXml, LuClock } from "react-icons/lu";
 
 const HeroCard = () => {
     return (
         <div className="hero-visual">
             <div className="hero-visual__info-card hero-visual__info-card--top">
                 <div className="icon">
-                    <GiAlarmClock />
+                    <LuClock size={22} />
                 </div>
 
                 <div className="card-content">
-                    <div className="hero-visual__card-label">Experience</div>
-                    <div className="hero-visual__card-value">7+ Years</div>
+                    <div className="card-label">Experience</div>
+                    <div className="card-value">7+ Years</div>
                 </div>
             </div>
 
@@ -24,11 +24,13 @@ const HeroCard = () => {
             </div>
 
             <div className="hero-visual__info-card hero-visual__info-card--bottom">
-                <div className="hero-visual__icon">{/* Code icon */}</div>
+                <div className="icon">
+                    <LuCodeXml size={22} />
+                </div>
 
-                <div className="hero-visual__card-content">
-                    <div className="hero-visual__card-label">Focus</div>
-                    <div className="hero-visual__card-value">Design Systems &amp; UI</div>
+                <div className="card-content">
+                    <div className="card-label">Focus</div>
+                    <div className="card-value">Design Systems &amp; UI</div>
                 </div>
             </div>
         </div>
