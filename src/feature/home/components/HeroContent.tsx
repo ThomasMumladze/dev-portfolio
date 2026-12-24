@@ -3,16 +3,18 @@ const HeroContent = () => {
         <div className="hero-content reveal visible">
             <div className="hero-badge">
                 <span className="status-dot" aria-hidden="true"></span>
-                <span>Senior Product Designer &amp; Front-End Developer</span>
+                <span>.NET Developer &amp; Front-End Engineer</span>
             </div>
 
             <h1 className="hero-title">
-                Designing <span className="gradient-text">calm, refined</span> digital products that feel effortless.
+                Building <span className="gradient-text">modern digital</span> experiences with
+                <span className="gradient-text">.NET &amp; React</span>
             </h1>
 
             <p className="hero-subtitle">
-                I’m Alex Mercer—combining thoughtful product design with clean, accessible front-end engineering to turn
-                complex ideas into clear, durable web experiences.
+                I’m a developer focused on building clean, responsive, and user-friendly web applications. Combining .NET Core
+                backend development with modern React front-end technologies, I turn ideas into functional, scalable, and
+                intuitive digital products.
             </p>
 
             <div className="hero-cta">
