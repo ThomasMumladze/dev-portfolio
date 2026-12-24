@@ -49,6 +49,12 @@
                     width: 100%;
                 }
             }
+
+            &:hover {
+                box-shadow: 0 2px 3px 0px $border;
+                color: $text-main;
+                transform: translateY(-4px);
+            }
         }
     }
 }
