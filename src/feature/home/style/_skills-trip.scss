@@ -1,0 +1,54 @@
+@use "../../../style/variable" as *;
+
+.skills {
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 24px;
+    position: relative;
+    z-index: 1;
+
+    .skills-label {
+        text-align: center;
+        font-size: 0.76rem;
+        font-weight: 600;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        color: $text-muted;
+        margin-bottom: 22px;
+    }
+
+    .skills-grid {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+
+        .skill-pill {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 9px;
+            padding: 10px 16px;
+            border-radius: 12px;
+            background: $surface;
+            border: 1px solid $border;
+            font-size: 0.88rem;
+            font-weight: 500;
+            color: $text-secondary;
+            transition:
+                border-color 0.25s ease,
+                color 0.25s ease,
+                transform 0.25s $ease-calm;
+
+            .icon {
+                height: 15px;
+                width: 15px;
+
+                svg {
+                    height: 100%;
+                    width: 100%;
+                }
+            }
+        }
+    }
+}

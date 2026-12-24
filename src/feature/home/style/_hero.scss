@@ -1,5 +1,6 @@
 @use "./hero-card";
 @use "./hero-content";
+@use "./skills-trip";
 
 @use "../../../style/variable" as *;
 
@@ -17,7 +18,7 @@
     &--grid-container {
         display: grid;
         grid-template-columns: 1.12fr 0.88fr;
-        max-width: $container-max;
+        max-width: 1280px;
         align-items: center;
         gap: 56px;
         width: 100%;
@@ -50,4 +51,11 @@
         right: -120px;
         background: radial-gradient(circle, rgba(139, 127, 184, 0.5), transparent 70%);
     }
+}
+
+.skills-strip {
+    padding: 36px 0;
+    background: $bg-secondary;
+    border-top: 1px solid $border;
+    border-bottom: 1px solid $border;
 }
