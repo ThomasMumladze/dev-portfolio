@@ -3,7 +3,10 @@ import "./styles/_contact.scss";
 import { GoMail } from "react-icons/go";
 
 import { FiGithub, FiLinkedin, FiDribbble } from "react-icons/fi";
+
 import Form from "./components/Form";
+
+import { social_data } from "./config/socialMedia";
 
 const Contact = () => {
     return (
@@ -30,18 +33,19 @@ const Contact = () => {
                         </a>
 
                         <div className="social-row" aria-label="Social Links">
-                            <a href="https://github.com" target="_blank" rel="noopener noreferrer" className="social-btn">
-                                <FiGithub />
-                                GitHub
-                            </a>
-                            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" className="social-btn">
-                                <FiLinkedin />
-                                LinkedIn
-                            </a>
-                            <a href="https://dribbble.com" target="_blank" rel="noopener noreferrer" className="social-btn">
-                                <FiDribbble />
-                                Dribbble
-                            </a>
+                            {social_data.map((social) => (
+                                <a
+                                    key={social.id}
+                                    href={social.url}
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    className="social-btn"
+                                    aria-label={social.name}
+                                >
+                                    {social.icon}
+                                    {social.name}
+                                </a>
+                            ))}
                         </div>
                     </div>
                     <Form />
