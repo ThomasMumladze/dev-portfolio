@@ -1,0 +1,73 @@
+@use "../../../style/variable" as *;
+
+.work--container {
+    width: 100%;
+    max-width: $container-max;
+    margin: 0 auto;
+    padding: 0 24px;
+    position: relative;
+    z-index: 1;
+
+    .timeline {
+        position: relative;
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 24px;
+
+        &::before {
+            content: "";
+            position: absolute;
+            top: 26px;
+            left: 36px;
+            right: 36px;
+            height: 1px;
+            background: linear-gradient(90deg, rgba(124, 156, 191, 0.45), rgba(139, 127, 184, 0.45));
+            z-index: 0;
+        }
+
+        .step-card {
+            background: $surface;
+            border: 1px solid $border;
+            border-radius: $radius-card;
+            box-shadow: $shadow-card;
+            position: relative;
+            z-index: 1;
+            padding: 26px 24px;
+            transition: 0.15s ease-in-out;
+
+            .step-num {
+                width: 52px;
+                height: 52px;
+                border-radius: 14px;
+                background: $bg-secondary;
+                border: 1px solid $border;
+                display: grid;
+                place-items: center;
+                font-size: 0.95rem;
+                font-weight: 700;
+                color: $accent-blue;
+                margin-bottom: 20px;
+                box-shadow: 0 10px 24px -12px rgba(0, 0, 0, 0.7);
+            }
+
+            .step-title {
+                font-size: 0.9rem;
+                font-weight: 600;
+                color: $text-main;
+                margin-bottom: 8px;
+            }
+
+            .step-desc {
+                font-size: 0.8rem;
+                color: $text-secondary;
+                line-height: 1.65;
+            }
+
+            &:hover {
+                border-color: $border-hover;
+                box-shadow: $shadow-card, $shadow-glow;
+                transform: scale(1.03);
+            }
+        }
+    }
+}

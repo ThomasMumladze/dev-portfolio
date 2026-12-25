@@ -5,6 +5,8 @@
 @use "./skills-trip";
 @use "./about-me";
 @use "./services";
+@use "./my-work";
+@use "./github_repo";
 
 .home-page {
     .skills-strip {
@@ -14,17 +16,24 @@
         border-bottom: 1px solid $border;
     }
 
-    .about-me {
-        background-color: $bg-primary;
-        position: relative;
+    section {
         padding: $section-pad 0;
     }
 
+    .about-me {
+        background-color: $bg-primary;
+        position: relative;
+    }
+
+    .how-i-work-section,
     .services {
         background-color: $bg-secondary;
         border-top: 1px solid rgba(38, 43, 53, 0.55);
         border-bottom: 1px solid rgba(38, 43, 53, 0.55);
-        padding: $section-pad 0;
+    }
+
+    .git-hub-repository {
+        padding: 36px 24px;
     }
 
     section {
