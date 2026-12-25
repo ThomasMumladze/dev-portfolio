@@ -2,8 +2,7 @@ import { createBrowserRouter } from "react-router";
 
 import { lazy } from "react";
 
-import Home from "./page/Home";
-
+const Home = lazy(() => import("./feature/home/Home"));
 const Project = lazy(() => import("./page/Project"));
 const About = lazy(() => import("./page/About"));
 const Contact = lazy(() => import("./page/Contact"));
