@@ -10,11 +10,7 @@ import { Outlet, useLocation } from "react-router";
 // ========== component ========== //
 // import ContextMenu from "./components/ContextMenu";
 
-// ========== Authorization ========== //
-import useAuthorization from "./hook/useAuthorization";
-
 function App() {
-    const { ...authorization } = useAuthorization();
     const location = useLocation();
 
     useEffect(() => {
@@ -25,7 +21,7 @@ function App() {
         <>
             {/* <ContextMenu /> */}
             <main>
-                <Outlet context={{ authorization }} />
+                <Outlet />
             </main>
         </>
     );
