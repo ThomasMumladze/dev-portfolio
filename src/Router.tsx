@@ -8,14 +8,6 @@ const About = lazy(() => import("./page/About"));
 const Contact = lazy(() => import("./feature/contact/Contact"));
 const PageNotFound = lazy(() => import("./page/PageNotFound"));
 
-const LogInPage: any = lazy(() => import("./page/admin/Login"));
-
-const Admin: any = lazy(() => import("./page/admin/Admin"));
-const AdminProjects: any = lazy(() => import("./page/admin/AdminProjects"));
-const DataEntry: any = lazy(() => import("./page/admin/DataEntry/DataEntry"));
-
-import { ProtectedRoute } from "./helper/protectedRoute";
-
 import Header from "./layout/Header";
 import Footer from "./layout/Footer";
 import App from "./App";
@@ -40,23 +32,6 @@ const route = createBrowserRouter([
     {
         path: "/*",
         Component: PageNotFound,
-    },
-    {
-        path: "/log-in",
-        Component: LogInPage,
-    },
-    {
-        path: "/admin-dashboard",
-        element: <ProtectedRoute />,
-        children: [
-            {
-                element: <Admin />,
-                children: [
-                    { index: true, Component: AdminProjects },
-                    { path: "add-project", Component: DataEntry },
-                ],
-            },
-        ],
     },
 ]);
 
