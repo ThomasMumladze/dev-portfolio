@@ -2,7 +2,7 @@
 import { useState } from "react";
 
 // ========== Constants ========== //
-import H3 from "../../../components/H3";
+import H3 from "../../../components/ui/H3";
 import Input from "../../../components/Input";
 import TextArea from "../../../components/Textarea";
 

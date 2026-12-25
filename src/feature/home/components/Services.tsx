@@ -1,42 +1,10 @@
-import { LuCode, LuDatabase, LuLayers3, LuCheck } from "react-icons/lu";
-const services_data = [
-    {
-        id: 1,
-        title: "Front-End Development",
-        icon: <LuCode size={20} />,
-        list: [
-            "React & TypeScript development",
-            "Responsive UI implementation",
-            "Reusable components & architecture",
-            "SCSS / Sass & Tailwind CSS",
-            "Performance optimization",
-        ],
-    },
-    {
-        id: 2,
-        title: "Back-End Development",
-        icon: <LuDatabase size={20} />,
-        list: [
-            ".NET Core & C# development",
-            "RESTful API development",
-            "Microsoft SQL Server",
-            "Entity Framework Core",
-            "Database design & integration",
-        ],
-    },
-    {
-        id: 3,
-        title: "Full-Stack Development",
-        icon: <LuLayers3 size={20} />,
-        list: [
-            "End-to-end web application development",
-            "Front-End & Back-End integration",
-            "API integration",
-            "Authentication & authorization",
-            "Clean code & maintainable architecture",
-        ],
-    },
-];
+import { LuCheck } from "react-icons/lu";
+
+import H2 from "../../../components/ui/H2";
+import P from "../../../components/ui/P";
+import H3 from "../../../components/ui/H3";
+
+import { services_data } from "../data/serviceData";
 
 const Services = () => {
     return (
@@ -44,13 +12,15 @@ const Services = () => {
             <div className="section--header">
                 <span className="section--header-eyebrow">Services</span>
 
-                <h2 className="section--header-title">
-                    Building modern web applications with clean code and thoughtful engineering.
-                </h2>
+                <H2
+                    className="section--header-title"
+                    children={<>Building modern web applications with clean code and thoughtful engineering.</>}
+                />
 
-                <p className="section--header-desc">
-                    Clear, focused capabilities designed for teams and founders who value thoughtful execution.
-                </p>
+                <P
+                    className="section--header-desc"
+                    title="Clear, focused capabilities designed for teams and founders who value thoughtful execution."
+                />
             </div>
 
             <div className="service-grid">
@@ -58,7 +28,7 @@ const Services = () => {
                     <article className="service-card" key={service.id}>
                         <div className="service-icon">{service.icon}</div>
 
-                        <h3 className="service-title">{service.title}</h3>
+                        <H3 title={service.title} className="service-title" />
 
                         <ul className="service-list">
                             {service.list.map((item, index) => (

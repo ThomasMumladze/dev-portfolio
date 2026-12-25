@@ -3,8 +3,6 @@ import { createBrowserRouter } from "react-router";
 import { lazy } from "react";
 
 const Home = lazy(() => import("./feature/home/Home"));
-const Project = lazy(() => import("./page/Project"));
-const About = lazy(() => import("./page/About"));
 const Contact = lazy(() => import("./feature/contact/Contact"));
 const PageNotFound = lazy(() => import("./page/PageNotFound"));
 
@@ -25,8 +23,6 @@ const route = createBrowserRouter([
         children: [
             { index: true, Component: Home },
             { path: "/contact", Component: Contact },
-            { path: "/project", Component: Project },
-            { path: "/about-me", Component: About },
         ],
     },
     {

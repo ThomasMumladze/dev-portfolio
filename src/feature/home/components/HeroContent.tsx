@@ -1,3 +1,5 @@
+import H1 from "../../../components/ui/H1";
+
 const HeroContent = () => {
     return (
         <div className="hero-content reveal visible">
@@ -6,10 +8,15 @@ const HeroContent = () => {
                 <span>.NET Developer &amp; Front-End Engineer</span>
             </div>
 
-            <h1 className="hero-title">
-                Building <span className="gradient-text">modern digital</span> experiences with
-                <span className="gradient-text">.NET &amp; React</span>
-            </h1>
+            <H1
+                className="hero-title"
+                children={
+                    <>
+                        Building <span className="gradient-text">modern digital</span> experiences with
+                        <span className="gradient-text">.NET &amp; React</span>
+                    </>
+                }
+            />
 
             <p className="hero-subtitle">
                 I’m a developer focused on building clean, responsive, and user-friendly web applications. Combining .NET Core

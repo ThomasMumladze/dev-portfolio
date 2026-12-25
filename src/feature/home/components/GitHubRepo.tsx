@@ -7,7 +7,7 @@ import { getGitHubRepositories } from "../../../assets/api/gitHubApi";
 import { useEffect, useState } from "react";
 
 // ==========  Component ========== //
-import H3 from "../../../components/H3";
+import H3 from "../../../components/ui/H3";
 import Loading from "../../../components/Loading";
 
 // ==========  React Icons ========== //

@@ -1,5 +1,3 @@
-import "./_button.scss";
-
 // ========== props interface ========== //
 interface Props {
     children: any;

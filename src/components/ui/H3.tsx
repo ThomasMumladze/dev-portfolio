@@ -1,15 +1,12 @@
 // ========== props interface ========== //
 interface Props {
     title: string;
+    className?: string;
 }
 const H3 = (props: Props) => {
-    const { title } = props;
+    const { className, title } = props;
 
-    return (
-        <div className="sub-title">
-            <h3>{title}</h3>
-        </div>
-    );
+    return <h3 className={className}>{title}</h3>;
 };
 
 export default H3;

@@ -1,4 +1,5 @@
 import "./App.scss";
+import "./components/style/index.scss";
 
 // ========== React Hook ========== //
 import { useEffect } from "react";
@@ -11,10 +12,9 @@ import { Outlet, useLocation } from "react-router";
 
 // ========== Authorization ========== //
 import useAuthorization from "./hook/useAuthorization";
-import type { Authorization } from "./types/authorization";
 
 function App() {
-    const { ...authorization } = useAuthorization() as Authorization;
+    const { ...authorization } = useAuthorization();
     const location = useLocation();
 
     useEffect(() => {

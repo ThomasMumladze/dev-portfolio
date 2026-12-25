@@ -1,6 +1,6 @@
 // ========== React ========== //
 import { useState } from "react";
-import H3 from "../../../components/H3";
+import H3 from "../../../components/ui/H3";
 import Input from "../../../components/Input";
 
 const AddContact = () => {
