@@ -1,0 +1,68 @@
+@use "../../../style/variable" as *;
+
+.services-wrapper {
+    width: 100%;
+    max-width: $container-max;
+    margin: 0 auto;
+    padding: 0 24px;
+    position: relative;
+    z-index: 1;
+
+    .service-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 24px;
+
+        .service-card {
+            padding: 32px 28px;
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+            background: $surface;
+            border: 1px solid $border;
+            border-radius: $radius-card;
+            box-shadow: $shadow-card;
+
+            .service-icon {
+                width: 48px;
+                height: 48px;
+                border-radius: 14px;
+                background: $gradient-subtle;
+                border: 1px solid rgba(139, 127, 184, 0.28);
+                display: grid;
+                place-items: center;
+                color: $accent-violet;
+                margin-bottom: 22px;
+            }
+
+            .service-title {
+                font-size: 1.2rem;
+                font-weight: 600;
+                color: $text-main;
+                margin-bottom: 12px;
+                letter-spacing: -0.015em;
+            }
+
+            .service-list {
+                list-style: none;
+                display: grid;
+                gap: 11px;
+                margin-top: 8px;
+
+                li {
+                    display: flex;
+                    align-items: flex-start;
+                    gap: 10px;
+                    font-size: 0.83rem;
+                    color: $text-secondary;
+                    line-height: 1.5;
+                }
+            }
+
+            &:hover {
+                border-color: $border-hover;
+                box-shadow: $shadow-card, $shadow-glow;
+            }
+        }
+    }
+}
