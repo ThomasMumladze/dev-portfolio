@@ -5,6 +5,8 @@ import HeroContent from "./components/HeroContent";
 import Skills from "./components/Skills";
 import AboutMe from "./components/AboutMe";
 import Services from "./components/Services";
+import GitHubRepo from "./components/GitHubRepo";
+import MyWork from "./components/MyWork";
 
 const Home = () => {
     return (
@@ -28,6 +30,14 @@ const Home = () => {
 
             <section className="services">
                 <Services />
+            </section>
+
+            <section className="git-hub-repository">
+                <GitHubRepo loadingStart={1} />
+            </section>
+
+            <section className="how-i-work-section">
+                <MyWork />
             </section>
         </div>
     );
