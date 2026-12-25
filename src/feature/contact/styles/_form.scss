@@ -1,0 +1,52 @@
+@use "../../../style/variable" as *;
+
+.contact-form {
+    display: grid;
+    gap: 16px;
+
+    .form-row {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 16px;
+
+        .field {
+            display: flex;
+            flex-direction: column;
+            gap: 7px;
+
+            label {
+                font-size: 0.82rem;
+                font-weight: 500;
+                color: $text-secondary;
+            }
+        }
+    }
+
+    .field {
+        display: flex;
+        flex-direction: column;
+        gap: 7px;
+
+        label {
+            font-size: 0.82rem;
+            font-weight: 500;
+            color: $text-secondary;
+        }
+    }
+
+    input,
+    textarea {
+        width: 100%;
+        padding: 12px 14px;
+        border-radius: 12px;
+        background: #0f1115;
+        border: 1px solid $border;
+        font-size: 0.94rem;
+        color: $text-main;
+        transition:
+            border-color 0.2s ease,
+            box-shadow 0.2s ease;
+        outline: none;
+        resize: vertical;
+    }
+}

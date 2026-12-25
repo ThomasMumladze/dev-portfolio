@@ -5,7 +5,7 @@ import { lazy } from "react";
 const Home = lazy(() => import("./feature/home/Home"));
 const Project = lazy(() => import("./page/Project"));
 const About = lazy(() => import("./page/About"));
-const Contact = lazy(() => import("./page/Contact"));
+const Contact = lazy(() => import("./feature/contact/Contact"));
 const PageNotFound = lazy(() => import("./page/PageNotFound"));
 
 const LogInPage: any = lazy(() => import("./page/admin/Login"));
