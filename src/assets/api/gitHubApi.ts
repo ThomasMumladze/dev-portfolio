@@ -32,7 +32,7 @@ export const getGitHubRepositories = async (signal?: AbortSignal) => {
             signal,
             params: {
                 sort: "update",
-                per_page: 4,
+                per_page: 6,
             },
         })
         .catch((Err) => {

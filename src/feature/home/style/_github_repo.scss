@@ -1,0 +1,160 @@
+@use "../../../style/variable" as *;
+
+.github-repo {
+    &--header {
+        align-items: center;
+        display: flex;
+        justify-content: space-between;
+        font-size: 14px;
+        margin-bottom: 22px;
+
+        a {
+            color: #fff;
+        }
+    }
+
+    .error-message {
+        align-items: center;
+        display: flex;
+        color: #fff;
+        font-size: 19px;
+        text-transform: uppercase;
+        gap: 10px;
+
+        svg {
+            font-size: 1.7rem;
+        }
+    }
+
+    &--card {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        grid-template-rows: repeat(2, 1fr);
+        grid-column-gap: 20px;
+        grid-row-gap: 20px;
+
+        p {
+            font-size: 13px;
+            color: #ccc;
+            width: 180px;
+        }
+
+        .wrapper {
+            background: $surface;
+            border: 1px solid $border;
+            border-radius: $radius-card;
+            box-shadow: $shadow-card;
+            border-radius: 12px;
+            padding: 18px;
+            width: 100%;
+            height: max-content;
+            transition: 0.2s ease-in-out;
+
+            &:hover {
+                border-color: $border-hover;
+                box-shadow: $shadow-card, $shadow-glow;
+                transform: translateY(-6px);
+            }
+
+            &-header {
+                align-items: flex-start;
+                gap: 16px;
+                display: flex;
+                margin-bottom: 16px;
+
+                .repo-icon {
+                    span {
+                        align-items: center;
+                        background-color: #202534;
+                        border-radius: 8px;
+                        display: flex;
+                        justify-content: center;
+                        padding: 10px;
+
+                        svg {
+                            color: #7c9cbf;
+                            font-size: 1.5rem;
+                        }
+                    }
+                }
+
+                blockquote {
+                    span {
+                        color: #979797;
+                        font-size: 11px;
+                    }
+                }
+            }
+
+            .language-usage {
+                > div {
+                    align-items: center;
+                    display: flex;
+                    justify-content: space-between;
+                    margin-bottom: 6px;
+                    gap: 20px;
+
+                    p {
+                        color: #9aa3af;
+                    }
+
+                    .w-indicator {
+                        background-color: #202534;
+                        position: relative;
+                        width: 100%;
+                        border-radius: 999px;
+
+                        > div {
+                            border-radius: 999px;
+                            background: linear-gradient(135deg, #7c9cbf 0%, #8b7fb8 100%);
+                            padding: 3px;
+                        }
+                    }
+                }
+            }
+
+            .default-branch {
+                align-items: center;
+                display: flex;
+                gap: 16px;
+                justify-content: space-between;
+                margin-bottom: 10px;
+
+                p {
+                    color: #9aa3af;
+                    width: max-content;
+                }
+
+                span {
+                    align-items: center;
+                    display: flex;
+                    gap: 16px;
+                }
+            }
+
+            .urls {
+                align-items: center;
+                display: flex;
+                font-size: 14px;
+                justify-content: space-between;
+                gap: 16px;
+
+                a {
+                    align-items: center;
+                    color: #fff;
+                    display: flex;
+                    gap: 4px;
+                    transition: 0.15s ease-in-out;
+
+                    &:first-child {
+                        cursor: copy;
+                    }
+
+                    &:hover {
+                        color: #8b7fb8;
+                    }
+                }
+            }
+        }
+    }
+}

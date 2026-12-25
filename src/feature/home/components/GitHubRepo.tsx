@@ -1,14 +1,14 @@
 import axios from "axios";
 
 // ==========  Api ========== //
-import { getGitHubRepositories } from "../assets/api/gitHubApi";
+import { getGitHubRepositories } from "../../../assets/api/gitHubApi";
 
 // ==========  React Hook ========== //
 import { useEffect, useState } from "react";
 
 // ==========  Component ========== //
-import H3 from "./H3";
-import Loading from "./Loading";
+import H3 from "../../../components/H3";
+import Loading from "../../../components/Loading";
 
 // ==========  React Icons ========== //
 import { FaLaptopCode } from "react-icons/fa";
@@ -17,7 +17,7 @@ import { FaRegClone } from "react-icons/fa";
 import { TbFaceIdError } from "react-icons/tb";
 
 // ==========  Helper ========== //
-import { handleTextCopy } from "../helper/TextCopy";
+import { handleTextCopy } from "../../../helper/TextCopy";
 
 interface Props {
     loadingStart: number | null;
@@ -40,7 +40,7 @@ const GitHubRepo = (props: Props) => {
                 const repos: any = await getGitHubRepositories(abortController.signal).then(
                     (response: any) => response?.data,
                 );
-                const repoList = repos.slice(0, 4);
+                const repoList = repos.slice(0, 6);
 
                 const enrichedRepos = await Promise.all(
                     repoList.map(async (repo: any) => {
@@ -96,7 +96,7 @@ const GitHubRepo = (props: Props) => {
                 <Loading loadingStart={loadingStart} />
             ) : (
                 <div className="github-repo--card">
-                    {sortedRepos.slice(0, 4).map((repo) => (
+                    {sortedRepos.slice(0, 6).map((repo) => (
                         <div key={repo.id} className="wrapper">
                             <div className="wrapper-header">
                                 <div className="repo-icon">
