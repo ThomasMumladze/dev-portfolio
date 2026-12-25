@@ -2,7 +2,7 @@ import "./_header.scss";
 // ========== component ========== //
 import { Link } from "react-router";
 
-import Navigation from "../components/Navigation";
+import Navigation from "../Navigation";
 
 const Header = () => {
     return (

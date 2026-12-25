@@ -6,8 +6,9 @@ const Home = lazy(() => import("./feature/home/Home"));
 const Contact = lazy(() => import("./feature/contact/Contact"));
 const PageNotFound = lazy(() => import("./page/PageNotFound"));
 
-import Header from "./layout/Header";
-import Footer from "./layout/Footer";
+import Header from "./components/layout/Header";
+import Footer from "./components/layout/Footer";
+
 import App from "./App";
 
 const route = createBrowserRouter([

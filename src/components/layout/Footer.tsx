@@ -2,8 +2,8 @@ import "./_footer.scss";
 
 import { useEffect, useState } from "react";
 
-import { CHANGELOG } from "../config/changelog";
-import { formatTime } from "../helper/formatTime";
+import { CHANGELOG } from "../../config/changelog";
+import { formatTime } from "../../helper/formatTime";
 
 const Clock = () => {
     const [time, setTime] = useState(() => formatTime());
