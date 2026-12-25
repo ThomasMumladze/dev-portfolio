@@ -47,10 +47,10 @@ const Header = () => {
     return (
         <header className="main-header">
             <div className="main-header--inner">
-                <a href="#top" className="brand" aria-label="Alex Mercer Home">
+                <Link to={"/"} className="brand" aria-label="Alex Mercer Home">
                     <span className="brand-mark">TM</span>
                     <span>Thomas mumladze</span>
-                </a>
+                </Link>
 
                 <Navigation />
 
