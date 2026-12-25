@@ -1,3 +1,5 @@
+import "./_button.scss";
+
 // ========== props interface ========== //
 interface Props {
     children: any;
@@ -8,7 +10,7 @@ interface Props {
 const Button = (props: Props) => {
     const { clickFunction, children, btnClassName } = props;
     return (
-        <button onClick={clickFunction} className={`btn-primary ${btnClassName || ""}`}>
+        <button onClick={clickFunction} className={`mine-btn ${btnClassName || ""}`}>
             {children}
         </button>
     );

@@ -1,16 +1,31 @@
-.btn-primary {
-    padding: 9px 18px;
-    font-size: 0.88rem;
-    border-radius: 10px;
-    background: $gradient-accent;
-    color: #0f1115;
+@use "../../../style/variable" as *;
+
+.mine-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 13px 24px;
+    border-radius: $radius-btn;
+    font-size: 0.94rem;
     font-weight: 600;
-    box-shadow: 0 10px 26px -10px rgba(124, 156, 191, 0.55);
-    transition: 0.15s ease-in-out;
-    width: 100%;
+    cursor: pointer;
+    border: 1px solid transparent;
+    transition:
+        transform 0.25s $ease-calm,
+        box-shadow 0.25s $ease-calm,
+        border-color 0.25s $ease-calm,
+        background-color 0.25s $ease-calm;
+    white-space: nowrap;
 
     &:hover {
         transform: translateY(-2px);
         box-shadow: 0 14px 32px -10px rgba(139, 127, 184, 0.65);
     }
+}
+
+.btn-primary {
+    background: $gradient-accent;
+    color: #0f1115;
+    box-shadow: 0 10px 26px -10px rgba(124, 156, 191, 0.55);
 }
