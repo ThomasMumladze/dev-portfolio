@@ -32,7 +32,9 @@ const Footer = () => {
             <div className="footer-container">
                 <p>© 2026 / 25 / dec Created By Thomas Mumladze.</p>
                 <p>Tbilisi: {time}</p>
-                <p>appV: {CHANGELOG && CHANGELOG.map((item, index: number) => <span key={index}>{item.version}</span>)}</p>
+                <p>
+                    appV: <span>{CHANGELOG[CHANGELOG.length - 1]?.version}</span>
+                </p>
             </div>
         </footer>
     );
