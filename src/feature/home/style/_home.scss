@@ -1,0 +1,70 @@
+@use "../../../style/variable" as *;
+@use "./hero";
+@use "./hero-card";
+@use "./hero-content";
+@use "./skills-trip";
+@use "./about-me";
+@use "./services";
+
+.home-page {
+    .skills-strip {
+        padding: 36px 0;
+        background: $bg-secondary;
+        border-top: 1px solid $border;
+        border-bottom: 1px solid $border;
+    }
+
+    .about-me {
+        background-color: $bg-primary;
+        position: relative;
+        padding: $section-pad 0;
+    }
+
+    .services {
+        background-color: $bg-secondary;
+        border-top: 1px solid rgba(38, 43, 53, 0.55);
+        border-bottom: 1px solid rgba(38, 43, 53, 0.55);
+        padding: $section-pad 0;
+    }
+
+    section {
+        .section--header {
+            max-width: 640px;
+            margin-bottom: 52px;
+
+            &-eyebrow {
+                display: inline-flex;
+                align-items: center;
+                gap: 8px;
+                font-size: 0.78rem;
+                font-weight: 600;
+                letter-spacing: 0.12em;
+                text-transform: uppercase;
+                color: $accent-blue;
+                margin-bottom: 16px;
+
+                &::before {
+                    content: "";
+                    width: 18px;
+                    height: 1px;
+                    background: $gradient-accent;
+                }
+            }
+
+            &-title {
+                font-size: clamp(1.7rem, 3.2vw, 1.85rem);
+                font-weight: 700;
+                letter-spacing: -0.025em;
+                line-height: 1.18;
+                margin-bottom: 14px;
+                color: $text-main;
+            }
+
+            &-desc {
+                font-size: 0.85rem;
+                color: $text-secondary;
+                line-height: 1.7;
+            }
+        }
+    }
+}
