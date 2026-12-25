@@ -26,7 +26,7 @@ const Contact = () => {
                             rel="noopener noreferrer"
                         >
                             <GoMail />
-                            <span>hello@alexmercer.design</span>
+                            <span>mumladzea4@gmail.com</span>
                         </a>
 
                         <div className="social-row" aria-label="Social Links">
