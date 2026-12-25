@@ -33,7 +33,7 @@ const Home = () => {
             </section>
 
             <section className="git-hub-repository">
-                <GitHubRepo loadingStart={1} />
+                <GitHubRepo loadingStart={1} />{" "}
             </section>
 
             <section className="how-i-work-section">
