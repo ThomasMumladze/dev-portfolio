@@ -2,11 +2,9 @@ import "./styles/_contact.scss";
 
 import { GoMail } from "react-icons/go";
 
-import { FiGithub, FiLinkedin, FiDribbble } from "react-icons/fi";
-
 import Form from "./components/Form";
 
-import { social_data } from "./config/socialMedia";
+import { social_data } from "./config/socialMediaData";
 
 const Contact = () => {
     return (
