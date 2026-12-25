@@ -18,10 +18,10 @@ const HeroContent = () => {
             </p>
 
             <div className="hero-cta">
-                <a href="#work" className="btn btn-primary">
+                <a href="#work" className="mine-btn btn-primary">
                     <span>View Selected Work</span>
                 </a>
-                <a href="#contact" className="btn btn-secondary">
+                <a href="#contact" className="mine-btn btn-secondary">
                     Get in Touch
                 </a>
             </div>
